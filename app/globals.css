@@ -5,17 +5,63 @@ body {
   justify-content: center;
   align-items: center;
   font-family: Arial, Helvetica, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
 }
 
-ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+main {
+  max-width: 640px;
+  padding: 2rem;
   text-align: center;
 }
 
-li {
-  font-size: 4rem;
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.5rem, 10vw, 5rem);
   text-transform: uppercase;
-  line-height: 1.4;
+  letter-spacing: 0.05em;
+  background: linear-gradient(90deg, #f7b731, #fc5c65);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.total {
+  margin: 2.5rem 0;
+  padding: 1.5rem;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  background: #161b22;
+}
+
+.total strong {
+  display: block;
+  font-size: clamp(3rem, 12vw, 5rem);
+  line-height: 1.1;
+  color: #3fb950;
+}
+
+.total span {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+a {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  background: #238636;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  background: #2ea043;
 }
