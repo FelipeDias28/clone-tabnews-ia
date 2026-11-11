@@ -1,0 +1,15 @@
+# clone-tabnews-ia
+
+Site em Next.js (App Router).
+
+## Comandos
+
+- `npm run dev`: servidor de desenvolvimento em `http://localhost:3000`.
+- `npm run build`: build de produção.
+- `npm start`: serve o build de produção.
+
+## Convenções
+
+- Manter o mínimo de código possível.
+- Seguir as convenções modernas do Next.js (App Router, pasta `app/`).
+- Repositório: `FelipeDias28/clone-tabnews-ia`, branch principal `main`.
