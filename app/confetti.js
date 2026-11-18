@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Confetti from "react-confetti";
+import dynamic from "next/dynamic";
+
+const Confetti = dynamic(() => import("react-confetti"), { ssr: false });
 
 export default function ConfettiBurst() {
   const [size, setSize] = useState(null);

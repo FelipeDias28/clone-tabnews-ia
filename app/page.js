@@ -1,13 +1,17 @@
 import ConfettiBurst from "./confetti";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
 async function getTotal() {
-  const res = await fetch(
-    "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1",
-    { cache: "no-store" },
-  );
-  return res.headers.get("x-pagination-total-rows");
+  try {
+    const res = await fetch(
+      "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1",
+      { signal: AbortSignal.timeout(3000) },
+    );
+    return res.headers.get("x-pagination-total-rows");
+  } catch {
+    return null;
+  }
 }
 
 export default async function Home() {
