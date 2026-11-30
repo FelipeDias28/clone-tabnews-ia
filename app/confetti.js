@@ -6,13 +6,12 @@ import dynamic from "next/dynamic";
 const Confetti = dynamic(() => import("react-confetti"), { ssr: false });
 
 export default function ConfettiBurst() {
-  const [size, setSize] = useState(null);
+  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    setSize({ width: window.innerWidth, height: window.innerHeight });
-    const timer = setTimeout(() => setSize(null), 7000);
+    const timer = setTimeout(() => setVisible(false), 7000);
     return () => clearTimeout(timer);
   }, []);
 
-  return size && <Confetti {...size} recycle={false} />;
+  return visible && <Confetti recycle={false} />;
 }
