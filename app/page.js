@@ -1,6 +1,6 @@
 import ConfettiBurst from "./confetti";
 
-export const revalidate =    60;
+export const revalidate = 60;
 
 async function getTotal() {
   try {
@@ -20,7 +20,6 @@ export default async function Home() {
   return (
     <main>
       <ConfettiBurst />
-      <script src="https://example.com/script.js" />
       <h1>Em Construção</h1>
       <p>
         Estamos nesse momento reconstruindo o TabNews, um lugar na internet para
