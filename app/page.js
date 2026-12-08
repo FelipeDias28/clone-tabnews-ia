@@ -20,7 +20,7 @@ export default async function Home() {
   return (
     <main>
       <ConfettiBurst />
-      <h1>Em Obras</h1>
+      <h1>Em Construção</h1>
       <p>
         Estamos nesse momento reconstruindo o TabNews, um lugar na internet para
         quem trabalha com tecnologia e precisa consumor conteúdos com valor
