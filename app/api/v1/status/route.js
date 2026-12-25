@@ -4,8 +4,7 @@ export async function GET() {
   const version = await query("SHOW server_version;");
   const maxConnections = await query("SHOW max_connections;");
   const openedConnections = await query(
-    "SELECT count(*)::int AS count FROM pg_stat_activity WHERE datname = $1;",
-    [process.env.POSTGRES_DB],
+    "SELECT count(*)::int AS count FROM pg_stat_activity WHERE datname = current_database();",
   );
 
   return Response.json({
