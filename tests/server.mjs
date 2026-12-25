@@ -1,6 +1,8 @@
 import { spawn } from "node:child_process";
 
 export async function setup() {
+  process.loadEnvFile(".env.development");
+
   const server = spawn("npx", ["next", "start", "-p", "3001"], {
     detached: true,
     stdio: "ignore",

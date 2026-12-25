@@ -13,3 +13,4 @@ Site em Next.js (App Router).
 - Manter o mínimo de código possível.
 - Seguir as convenções modernas do Next.js (App Router, pasta `app/`).
 - Repositório: `FelipeDias28/clone-tabnews-ia`, branch principal `main`.
+- Toda rota precisa de um teste E2E em `tests/`, que acessa o servidor e o banco de verdade (sem mocks).
